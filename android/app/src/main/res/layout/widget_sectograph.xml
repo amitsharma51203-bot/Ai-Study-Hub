@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_card_background"
+    android:padding="12dp">
+
+    <!-- Top: Dynamic Clock Dial View -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/sectograph_dial_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:contentDescription="Sectograph Dial" />
+    </FrameLayout>
+
+    <!-- Toggle Hours Buttons (6H / 12H / 24H) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_marginVertical="8dp">
+
+        <Button
+            android:id="@+id/btn_toggle_6h"
+            android:layout_width="50dp"
+            android:layout_height="32dp"
+            android:background="@drawable/widget_button_inactive"
+            android:text="6H"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_toggle_12h"
+            android:layout_width="50dp"
+            android:layout_height="32dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/widget_button_active"
+            android:text="12H"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_toggle_24h"
+            android:layout_width="50dp"
+            android:layout_height="32dp"
+            android:background="@drawable/widget_button_inactive"
+            android:text="24H"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Sectograph Text Information -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SECTOGRAPH TIMING DIAL"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Active Task Block -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="6dp"
+        android:background="#F9FAFB"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● ACTIVE TASK"
+            android:textColor="#10B981"
+            android:textStyle="bold"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/active_task_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No active task scheduled"
+            android:textColor="#374151"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Free hour"
+            android:textColor="#6B7280"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Upcoming Task (12 Hours) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="6dp"
+        android:background="#F9FAFB"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UPCOMING (NEXT 12 HOURS)"
+            android:textColor="#6366F1"
+            android:textStyle="bold"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/upcoming_tasks_sectograph"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No tasks scheduled in next 12 hours"
+            android:textColor="#6B7280"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Bottom Summary Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingTop="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total scheduled study time:"
+            android:textColor="#4B5563"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/study_time_summary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="0.0 Hours (0 Blocks)"
+            android:textColor="#4F46E5"
+            android:textStyle="bold"
+            android:textSize="11sp" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Global variables with default dark theme */
+:root {
+  --bg-app: #090d16;
+  --bg-card: #111827;
+  --bg-inner: #0f172a;
+  --text-main: #e2e8f0;
+  --text-bold: #ffffff;
+  --text-muted: #94a3b8;
+  --text-desc: #64748b;
+  --border-main: #1f293d;
+}
+
+/* Light Theme Color Presets with Unique High-Contrast Borders & Typography */
+.theme-light-slate {
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-inner: #f1f5f9;
+  --text-main: #1e293b;
+  --text-bold: #000000;
+  --text-muted: #475569;
+  --text-desc: #64748b;
+  --border-main: #cbd5e1;
+}
+
+.theme-light-rose {
+  --bg-app: #fff1f2;
+  --bg-card: #ffffff;
+  --bg-inner: #ffe4e6;
+  --text-main: #27030d;
+  --text-bold: #000000;
+  --text-muted: #881337;
+  --text-desc: #9f1239;
+  --border-main: #fecdd3;
+}
+
+.theme-light-mint {
+  --bg-app: #f0fdf4;
+  --bg-card: #ffffff;
+  --bg-inner: #dcfce7;
+  --text-main: #0a2e16;
+  --text-bold: #000000;
+  --text-muted: #166534;
+  --text-desc: #15803d;
+  --border-main: #bbf7d0;
+}
+
+.theme-light-amber {
+  --bg-app: #fffbeb;
+  --bg-card: #ffffff;
+  --bg-inner: #fef3c7;
+  --text-main: #2e1002;
+  --text-bold: #000000;
+  --text-muted: #78350f;
+  --text-desc: #92400e;
+  --border-main: #fde68a;
+}
+
+.theme-light-sky {
+  --bg-app: #f0f9ff;
+  --bg-card: #ffffff;
+  --bg-inner: #e0f2fe;
+  --text-main: #031b2e;
+  --text-bold: #000000;
+  --text-muted: #0369a1;
+  --text-desc: #0284c7;
+  --border-main: #bae6fd;
+}
+
+.theme-light-lavender {
+  --bg-app: #faf5ff;
+  --bg-card: #ffffff;
+  --bg-inner: #f3e8ff;
+  --text-main: #240242;
+  --text-bold: #000000;
+  --text-muted: #6b21a8;
+  --text-desc: #7e22ce;
+  --border-main: #e9d5ff;
+}
+
+.theme-light-coral {
+  --bg-app: #fff7ed;
+  --bg-card: #ffffff;
+  --bg-inner: #ffedd5;
+  --text-main: #2e0a02;
+  --text-bold: #000000;
+  --text-muted: #7c2d12;
+  --text-desc: #9a3412;
+  --border-main: #fed7aa;
+}
+
+.theme-light-teal {
+  --bg-app: #f0fdfa;
+  --bg-card: #ffffff;
+  --bg-inner: #ccfbf1;
+  --text-main: #021e1d;
+  --text-bold: #000000;
+  --text-muted: #115e59;
+  --text-desc: #0f766e;
+  --border-main: #99f6e4;
+}
+
+.theme-light-lime {
+  --bg-app: #f7fee7;
+  --bg-card: #ffffff;
+  --bg-inner: #ecfccb;
+  --text-main: #111f02;
+  --text-bold: #000000;
+  --text-muted: #3f6212;
+  --text-desc: #4d7c0f;
+  --border-main: #d9f99d;
+}
+
+/* Override background helper classes in Light Themes */
+[class*="theme-light-"] {
+  background-color: var(--bg-app) !important;
+  color: var(--text-main) !important;
+}
+
+[class*="theme-light-"] .bg-\[\#0A0C10\],
+[class*="theme-light-"] .bg-\[\#0a0c10\],
+[class*="theme-light-"] .bg-\[\#0A0C10\]\/30 {
+  background-color: var(--bg-inner) !important;
+}
+
+[class*="theme-light-"] .bg-\[\#161B22\],
+[class*="theme-light-"] .bg-\[\#161b22\],
+[class*="theme-light-"] .bg-\[\#161B22\]\/60,
+[class*="theme-light-"] .bg-\[\#161B22\]\/90 {
+  background-color: var(--bg-card) !important;
+}
+
+/* Borders */
+[class*="theme-light-"] .border-slate-800,
+[class*="theme-light-"] .border-slate-900,
+[class*="theme-light-"] .border-\[\#1e293b\],
+[class*="theme-light-"] .border-slate-700 {
+  border-color: var(--border-main) !important;
+}
+
+/* Text overrides */
+[class*="theme-light-"] .text-slate-100,
+[class*="theme-light-"] .text-white {
+  color: var(--text-bold) !important;
+}
+
+[class*="theme-light-"] .text-slate-200,
+[class*="theme-light-"] .text-slate-300,
+[class*="theme-light-"] h1,
+[class*="theme-light-"] h2,
+[class*="theme-light-"] h3,
+[class*="theme-light-"] h4 {
+  color: var(--text-main) !important;
+}
+
+[class*="theme-light-"] .text-slate-400 {
+  color: var(--text-muted) !important;
+}
+
+[class*="theme-light-"] .text-slate-500 {
+  color: var(--text-desc) !important;
+}
+
+/* Ensure headings have high contrast bold text */
+[class*="theme-light-"] h1,
+[class*="theme-light-"] h2,
+[class*="theme-light-"] h3 {
+  color: var(--text-bold) !important;
+}
+
+/* Select, input, option list colors */
+[class*="theme-light-"] select,
+[class*="theme-light-"] input,
+[class*="theme-light-"] option,
+[class*="theme-light-"] textarea {
+  background-color: var(--bg-card) !important;
+  color: var(--text-bold) !important;
+  border-color: var(--border-main) !important;
+}
+
+/* Protect white text inside progress indicators, or elements with filled colored backgrounds */
+.theme-light-slate .bg-indigo-600, .theme-light-rose .bg-rose-600, .theme-light-mint .bg-emerald-600, .theme-light-amber .bg-amber-600, .theme-light-sky .bg-sky-600, .theme-light-lavender .bg-violet-600,
+.theme-light-slate .bg-indigo-600 *, .theme-light-rose .bg-rose-600 *, .theme-light-mint .bg-emerald-600 *, .theme-light-amber .bg-amber-600 *, .theme-light-sky .bg-sky-600 *, .theme-light-lavender .bg-violet-600 *,
+.theme-light-slate .bg-indigo-500, .theme-light-rose .bg-rose-500, .theme-light-mint .bg-emerald-500, .theme-light-amber .bg-amber-500, .theme-light-sky .bg-sky-500, .theme-light-lavender .bg-violet-500,
+.theme-light-slate .bg-indigo-500 *, .theme-light-rose .bg-rose-500 *, .theme-light-mint .bg-emerald-500 *, .theme-light-amber .bg-amber-500 *, .theme-light-sky .bg-sky-500 *, .theme-light-lavender .bg-violet-500 *,
+.theme-light-slate .bg-rose-600, .theme-light-rose .bg-rose-600, .theme-light-mint .bg-rose-600, .theme-light-amber .bg-rose-600, .theme-light-sky .bg-rose-600, .theme-light-lavender .bg-rose-600,
+.theme-light-slate .bg-rose-600 *, .theme-light-rose .bg-rose-600 *, .theme-light-mint .bg-rose-600 *, .theme-light-amber .bg-rose-600 *, .theme-light-sky .bg-rose-600 *, .theme-light-lavender .bg-rose-600 *,
+.theme-light-slate .bg-rose-500, .theme-light-rose .bg-rose-500, .theme-light-mint .bg-rose-500, .theme-light-amber .bg-rose-500, .theme-light-sky .bg-rose-500, .theme-light-lavender .bg-rose-500,
+.theme-light-slate .bg-rose-500 *, .theme-light-rose .bg-rose-500 *, .theme-light-mint .bg-rose-500 *, .theme-light-amber .bg-rose-500 *, .theme-light-sky .bg-rose-500 *, .theme-light-lavender .bg-rose-500 *,
+.theme-light-slate .bg-emerald-600, .theme-light-rose .bg-emerald-600, .theme-light-mint .bg-emerald-600, .theme-light-amber .bg-emerald-600, .theme-light-sky .bg-emerald-600, .theme-light-lavender .bg-emerald-600,
+.theme-light-slate .bg-emerald-600 *, .theme-light-rose .bg-emerald-600 *, .theme-light-mint .bg-emerald-600 *, .theme-light-amber .bg-emerald-600 *, .theme-light-sky .bg-emerald-600 *, .theme-light-lavender .bg-emerald-600 *,
+.theme-light-slate .bg-emerald-500, .theme-light-rose .bg-emerald-500, .theme-light-mint .bg-emerald-500, .theme-light-amber .bg-emerald-500, .theme-light-sky .bg-emerald-500, .theme-light-lavender .bg-emerald-500,
+.theme-light-slate .bg-emerald-500 *, .theme-light-rose .bg-emerald-500 *, .theme-light-mint .bg-emerald-500 *, .theme-light-amber .bg-emerald-500 *, .theme-light-sky .bg-emerald-500 *, .theme-light-lavender .bg-emerald-500 *,
+.theme-light-slate .bg-amber-600, .theme-light-rose .bg-amber-600, .theme-light-mint .bg-amber-600, .theme-light-amber .bg-amber-600, .theme-light-sky .bg-amber-600, .theme-light-lavender .bg-amber-600,
+.theme-light-slate .bg-amber-600 *, .theme-light-rose .bg-amber-600 *, .theme-light-mint .bg-amber-600 *, .theme-light-amber .bg-amber-600 *, .theme-light-sky .bg-amber-600 *, .theme-light-lavender .bg-amber-600 *,
+.theme-light-slate .bg-sky-600, .theme-light-rose .bg-sky-600, .theme-light-mint .bg-sky-600, .theme-light-amber .bg-sky-600, .theme-light-sky .bg-sky-600, .theme-light-lavender .bg-sky-600,
+.theme-light-slate .bg-sky-600 *, .theme-light-rose .bg-sky-600 *, .theme-light-mint .bg-sky-600 *, .theme-light-amber .bg-sky-600 *, .theme-light-sky .bg-sky-600 *, .theme-light-lavender .bg-sky-600 *,
+.theme-light-slate .bg-violet-600, .theme-light-rose .bg-violet-600, .theme-light-mint .bg-violet-600, .theme-light-amber .bg-violet-600, .theme-light-sky .bg-violet-600, .theme-light-lavender .bg-violet-600,
+.theme-light-slate .bg-violet-600 *, .theme-light-rose .bg-violet-600 *, .theme-light-mint .bg-violet-600 *, .theme-light-amber .bg-violet-600 *, .theme-light-sky .bg-violet-600 *, .theme-light-lavender .bg-violet-600 *,
+.theme-light-slate .bg-slate-800, .theme-light-rose .bg-slate-800, .theme-light-mint .bg-slate-800, .theme-light-amber .bg-slate-800, .theme-light-sky .bg-slate-800, .theme-light-lavender .bg-slate-800,
+.theme-light-slate .bg-slate-800 *, .theme-light-rose .bg-slate-800 *, .theme-light-mint .bg-slate-800 *, .theme-light-amber .bg-slate-800 *, .theme-light-sky .bg-slate-800 *, .theme-light-lavender .bg-slate-800 *,
+.theme-light-slate .bg-slate-900, .theme-light-rose .bg-slate-900, .theme-light-mint .bg-slate-900, .theme-light-amber .bg-slate-900, .theme-light-sky .bg-slate-900, .theme-light-lavender .bg-slate-900,
+.theme-light-slate .bg-slate-900 *, .theme-light-rose .bg-slate-900 *, .theme-light-mint .bg-slate-900 *, .theme-light-amber .bg-slate-900 *, .theme-light-sky .bg-slate-900 *, .theme-light-lavender .bg-slate-900 *,
+.theme-light-slate .bg-red-600, .theme-light-rose .bg-red-600, .theme-light-mint .bg-red-600, .theme-light-amber .bg-red-600, .theme-light-sky .bg-red-600, .theme-light-lavender .bg-red-600,
+.theme-light-slate .bg-red-600 *, .theme-light-rose .bg-red-600 *, .theme-light-mint .bg-red-600 *, .theme-light-amber .bg-red-600 *, .theme-light-sky .bg-red-600 *, .theme-light-lavender .bg-red-600 *,
+.theme-light-slate .bg-slate-950, .theme-light-rose .bg-slate-950, .theme-light-mint .bg-slate-950, .theme-light-amber .bg-slate-950, .theme-light-sky .bg-slate-950, .theme-light-lavender .bg-slate-950,
+.theme-light-slate .bg-slate-950 *, .theme-light-rose .bg-slate-950 *, .theme-light-mint .bg-slate-950 *, .theme-light-amber .bg-slate-950 *, .theme-light-sky .bg-slate-950 *, .theme-light-lavender .bg-slate-950 * {
+  color: #ffffff !important;
+}
+
+/* Explicit protection for white text inside high-contrast colored elements (500 to 950) in all Light Themes */
+.theme-light-slate [class*="bg-indigo-500"] *, .theme-light-rose [class*="bg-indigo-500"] *, .theme-light-mint [class*="bg-indigo-500"] *, .theme-light-amber [class*="bg-indigo-500"] *, .theme-light-sky [class*="bg-indigo-500"] *, .theme-light-lavender [class*="bg-indigo-500"] *,
+.theme-light-slate [class*="bg-indigo-600"] *, .theme-light-rose [class*="bg-indigo-600"] *, .theme-light-mint [class*="bg-indigo-600"] *, .theme-light-amber [class*="bg-indigo-600"] *, .theme-light-sky [class*="bg-indigo-600"] *, .theme-light-lavender [class*="bg-indigo-600"] *,
+.theme-light-slate [class*="bg-indigo-650"] *, .theme-light-rose [class*="bg-indigo-650"] *, .theme-light-mint [class*="bg-indigo-650"] *, .theme-light-amber [class*="bg-indigo-650"] *, .theme-light-sky [class*="bg-indigo-650"] *, .theme-light-lavender [class*="bg-indigo-650"] *,
+.theme-light-slate [class*="bg-indigo-700"] *, .theme-light-rose [class*="bg-indigo-700"] *, .theme-light-mint [class*="bg-indigo-700"] *, .theme-light-amber [class*="bg-indigo-700"] *, .theme-light-sky [class*="bg-indigo-700"] *, .theme-light-lavender [class*="bg-indigo-700"] *,
+.theme-light-slate [class*="bg-rose-500"] *, .theme-light-rose [class*="bg-rose-500"] *, .theme-light-mint [class*="bg-rose-500"] *, .theme-light-amber [class*="bg-rose-500"] *, .theme-light-sky [class*="bg-rose-500"] *, .theme-light-lavender [class*="bg-rose-500"] *,
+.theme-light-slate [class*="bg-rose-600"] *, .theme-light-rose [class*="bg-rose-600"] *, .theme-light-mint [class*="bg-rose-600"] *, .theme-light-amber [class*="bg-rose-600"] *, .theme-light-sky [class*="bg-rose-600"] *, .theme-light-lavender [class*="bg-rose-600"] *,
+.theme-light-slate [class*="bg-rose-700"] *, .theme-light-rose [class*="bg-rose-700"] *, .theme-light-mint [class*="bg-rose-700"] *, .theme-light-amber [class*="bg-rose-700"] *, .theme-light-sky [class*="bg-rose-700"] *, .theme-light-lavender [class*="bg-rose-700"] *,
+.theme-light-slate [class*="bg-emerald-500"] *, .theme-light-rose [class*="bg-emerald-500"] *, .theme-light-mint [class*="bg-emerald-500"] *, .theme-light-amber [class*="bg-emerald-500"] *, .theme-light-sky [class*="bg-emerald-500"] *, .theme-light-lavender [class*="bg-emerald-500"] *,
+.theme-light-slate [class*="bg-emerald-600"] *, .theme-light-rose [class*="bg-emerald-600"] *, .theme-light-mint [class*="bg-emerald-600"] *, .theme-light-amber [class*="bg-emerald-600"] *, .theme-light-sky [class*="bg-emerald-600"] *, .theme-light-lavender [class*="bg-emerald-600"] *,
+.theme-light-slate [class*="bg-red-500"] *, .theme-light-rose [class*="bg-red-500"] *, .theme-light-mint [class*="bg-red-500"] *, .theme-light-amber [class*="bg-red-500"] *, .theme-light-sky [class*="bg-red-500"] *, .theme-light-lavender [class*="bg-red-500"] *,
+.theme-light-slate [class*="bg-red-600"] *, .theme-light-rose [class*="bg-red-600"] *, .theme-light-mint [class*="bg-red-600"] *, .theme-light-amber [class*="bg-red-600"] *, .theme-light-sky [class*="bg-red-600"] *, .theme-light-lavender [class*="bg-red-600"] *,
+.theme-light-slate [class*="bg-slate-800"] *, .theme-light-rose [class*="bg-slate-800"] *, .theme-light-mint [class*="bg-slate-800"] *, .theme-light-amber [class*="bg-slate-800"] *, .theme-light-sky [class*="bg-slate-800"] *, .theme-light-lavender [class*="bg-slate-800"] *,
+.theme-light-slate [class*="bg-slate-900"] *, .theme-light-rose [class*="bg-slate-900"] *, .theme-light-mint [class*="bg-slate-900"] *, .theme-light-amber [class*="bg-slate-900"] *, .theme-light-sky [class*="bg-slate-900"] *, .theme-light-lavender [class*="bg-slate-900"] *,
+.theme-light-slate [class*="bg-indigo-500"] , .theme-light-rose [class*="bg-indigo-500"] , .theme-light-mint [class*="bg-indigo-500"] , .theme-light-amber [class*="bg-indigo-500"] , .theme-light-sky [class*="bg-indigo-500"] , .theme-light-lavender [class*="bg-indigo-500"] ,
+.theme-light-slate [class*="bg-indigo-600"] , .theme-light-rose [class*="bg-indigo-600"] , .theme-light-mint [class*="bg-indigo-600"] , .theme-light-amber [class*="bg-indigo-600"] , .theme-light-sky [class*="bg-indigo-600"] , .theme-light-lavender [class*="bg-indigo-600"] ,
+.theme-light-slate [class*="bg-indigo-650"] , .theme-light-rose [class*="bg-indigo-650"] , .theme-light-mint [class*="bg-indigo-650"] , .theme-light-amber [class*="bg-indigo-650"] , .theme-light-sky [class*="bg-indigo-650"] , .theme-light-lavender [class*="bg-indigo-650"] ,
+.theme-light-slate [class*="bg-indigo-700"] , .theme-light-rose [class*="bg-indigo-700"] , .theme-light-mint [class*="bg-indigo-700"] , .theme-light-amber [class*="bg-indigo-700"] , .theme-light-sky [class*="bg-indigo-700"] , .theme-light-lavender [class*="bg-indigo-700"] ,
+.theme-light-slate [class*="bg-rose-500"] , .theme-light-rose [class*="bg-rose-500"] , .theme-light-mint [class*="bg-rose-500"] , .theme-light-amber [class*="bg-rose-500"] , .theme-light-sky [class*="bg-rose-500"] , .theme-light-lavender [class*="bg-rose-500"] ,
+.theme-light-slate [class*="bg-rose-600"] , .theme-light-rose [class*="bg-rose-600"] , .theme-light-mint [class*="bg-rose-600"] , .theme-light-amber [class*="bg-rose-600"] , .theme-light-sky [class*="bg-rose-600"] , .theme-light-lavender [class*="bg-rose-600"] ,
+.theme-light-slate [class*="bg-rose-700"] , .theme-light-rose [class*="bg-rose-700"] , .theme-light-mint [class*="bg-rose-700"] , .theme-light-amber [class*="bg-rose-700"] , .theme-light-sky [class*="bg-rose-700"] , .theme-light-lavender [class*="bg-rose-700"] ,
+.theme-light-slate [class*="bg-emerald-500"] , .theme-light-rose [class*="bg-emerald-500"] , .theme-light-mint [class*="bg-emerald-500"] , .theme-light-amber [class*="bg-emerald-500"] , .theme-light-sky [class*="bg-emerald-500"] , .theme-light-lavender [class*="bg-emerald-500"] ,
+.theme-light-slate [class*="bg-emerald-600"] , .theme-light-rose [class*="bg-emerald-600"] , .theme-light-mint [class*="bg-emerald-600"] , .theme-light-amber [class*="bg-emerald-600"] , .theme-light-sky [class*="bg-emerald-600"] , .theme-light-lavender [class*="bg-emerald-600"] ,
+.theme-light-slate [class*="bg-red-500"] , .theme-light-rose [class*="bg-red-500"] , .theme-light-mint [class*="bg-red-500"] , .theme-light-amber [class*="bg-red-500"] , .theme-light-sky [class*="bg-red-500"] , .theme-light-lavender [class*="bg-red-500"] ,
+.theme-light-slate [class*="bg-red-600"] , .theme-light-rose [class*="bg-red-600"] , .theme-light-mint [class*="bg-red-600"] , .theme-light-amber [class*="bg-red-600"] , .theme-light-sky [class*="bg-red-600"] , .theme-light-lavender [class*="bg-red-600"] ,
+.theme-light-slate [class*="bg-slate-800"] , .theme-light-rose [class*="bg-slate-800"] , .theme-light-mint [class*="bg-slate-800"] , .theme-light-amber [class*="bg-slate-800"] , .theme-light-sky [class*="bg-slate-800"] , .theme-light-lavender [class*="bg-slate-800"] ,
+.theme-light-slate [class*="bg-slate-900"] , .theme-light-rose [class*="bg-slate-900"] , .theme-light-mint [class*="bg-slate-900"] , .theme-light-amber [class*="bg-slate-900"] , .theme-light-sky [class*="bg-slate-900"] , .theme-light-lavender [class*="bg-slate-900"] {
+  color: #ffffff !important;
+}
+
+/* Custom visual utility animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 3D Flip Card Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

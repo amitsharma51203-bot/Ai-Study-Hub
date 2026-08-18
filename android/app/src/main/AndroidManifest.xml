@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="co.median.android">
+
+    <!-- Notifications aur Alarm Permissions -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat">
+
+        <!-- 1. Target Exam Countdown Widget Receiver -->
+        <receiver
+            android:name="co.median.android.widgets.ExamCountdownWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/exam_countdown_widget_info" />
+        </receiver>
+
+        <!-- 2. Sectograph Timing Dial Widget Receiver -->
+        <receiver
+            android:name="co.median.android.widgets.SectographWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="co.median.android.widgets.ACTION_TOGGLE_HOURS" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sectograph_widget_info" />
+        </receiver>
+
+        <!-- 3. Task Reminder Alarm Receiver -->
+        <receiver
+            android:name="co.median.android.notification.TaskReminderReceiver"
+            android:exported="false" />
+
+        <!-- 4. Dismiss Notification Button Receiver -->
+        <receiver
+            android:name="co.median.android.notification.NotificationDismissReceiver"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Hub & Syllabus Assistant",
+  "description": "An AI-powered dashboard for student time management, syllabus tracking, AI flashcards, and a focus study timer with Sectograph visual scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
